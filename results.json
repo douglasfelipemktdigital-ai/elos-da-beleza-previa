@@ -1,0 +1,44 @@
+[
+  {
+    "label": "Evolução corporal",
+    "image": "./assets/results/corporal-01.jpeg",
+    "authorized": true,
+    "clinic": "",
+    "context": ""
+  },
+  {
+    "label": "Cuidado com o abdômen",
+    "image": "./assets/results/corporal-02.jpeg",
+    "authorized": true,
+    "clinic": "",
+    "context": ""
+  },
+  {
+    "label": "Contorno corporal",
+    "image": "./assets/results/corporal-03.jpeg",
+    "authorized": true,
+    "clinic": "",
+    "context": ""
+  },
+  {
+    "label": "Evolução abdominal",
+    "image": "./assets/results/corporal-04.jpeg",
+    "authorized": true,
+    "clinic": "",
+    "context": ""
+  },
+  {
+    "label": "Cuidado corporal",
+    "image": "./assets/results/corporal-05.jpeg",
+    "authorized": true,
+    "clinic": "",
+    "context": ""
+  },
+  {
+    "label": "Sua jornada de cuidado",
+    "image": "./assets/results/corporal-06.jpeg",
+    "authorized": true,
+    "clinic": "",
+    "context": ""
+  }
+]
