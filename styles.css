@@ -30,4 +30,6 @@
 .procedure-details li:before{display:none}.win-preview-icon{display:none}.win-preview{gap:8px}.win-preview>div{flex:1}
 
 
+.demo-banner{padding:12px 20px;background:#49363b;color:#fff;text-align:center;font-size:12px;letter-spacing:.04em}
+
 .review-banner{padding:12px 24px;background:#30252b;color:#fff;text-align:center;font:12px/1.6 var(--sans)}.review-banner nav{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;font-size:14px}.review-banner a{text-decoration:underline}
