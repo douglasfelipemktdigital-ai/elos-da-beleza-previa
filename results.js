@@ -12,6 +12,6 @@ export async function mountResults(){
  const label=()=>pause.textContent=paused?'Reproduzir':'Pausar';label();
  const move=direction=>{const step=track.querySelector('article').getBoundingClientRect().width+24;track.scrollTo({left:direction>0&&track.scrollLeft>=track.scrollWidth-track.clientWidth-4?0:Math.max(0,track.scrollLeft+step*direction),behavior:motion.matches?'instant':'smooth'});};
  slot.querySelectorAll('[data-result]').forEach(b=>b.onclick=()=>{if(b.dataset.result==='pause'){paused=!paused;label();}else move(b.dataset.result==='next'?1:-1);});
- slot.onmouseenter=()=>hover=true;slot.onmouseleave=()=>hover=false;
- const timer=setInterval(()=>{if(!slot.isConnected){clearInterval(timer);return;}if(!paused&&!hover&&!slot.contains(document.activeElement)&&!document.hidden)move(1);},6000);
+ slot.onpointerenter=e=>{if(e.pointerType==='mouse')hover=true;};slot.onpointerleave=()=>hover=false;
+ const timer=setInterval(()=>{if(!slot.isConnected){clearInterval(timer);return;}if(!paused&&!hover&&!(matchMedia('(hover: hover)').matches&&slot.contains(document.activeElement))&&!document.hidden)move(1);},4500);
 }
