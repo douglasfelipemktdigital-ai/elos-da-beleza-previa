@@ -32,4 +32,8 @@
 
 .demo-banner{padding:12px 20px;background:#49363b;color:#fff;text-align:center;font-size:12px;letter-spacing:.04em}
 
+.brand-symbol{width:72px;height:54px;object-fit:contain;flex:none}.brand{gap:14px}.wordmark{font-size:2.15rem}@media(max-width:600px){.brand-symbol{width:55px;height:44px}.brand{gap:10px}.wordmark{font-size:1.8rem}.wordmark small{font-size:.55rem}}
+
+.booking-calendar{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:24px}.booking-day input{position:absolute;opacity:0}.booking-day span{display:block;padding:14px 5px;text-align:center;border:1px solid #d8c9be;border-radius:12px;font-size:.78rem;cursor:pointer}.booking-day input:checked+span{background:#733f4e;color:white}.booking-day input:disabled+span{opacity:.35;cursor:default}.booking-day input:focus-visible+span{outline:2px solid #733f4e}
+
 .review-banner{padding:12px 24px;background:#30252b;color:#fff;text-align:center;font:12px/1.6 var(--sans)}.review-banner nav{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;font-size:14px}.review-banner a{text-decoration:underline}
